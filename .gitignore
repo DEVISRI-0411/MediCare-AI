@@ -1,0 +1,23 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/dist/
+
+# Uploaded files and local data
+backend/uploads/
+uploads/
+*.db
+
+# Editor settings
+.vscode/

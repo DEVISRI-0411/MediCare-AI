@@ -1,0 +1,256 @@
+
+.profile-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f9fc;
+  font-family: "Inter", sans-serif;
+  color: #243447;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.profile-label {
+  color: #299bc8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.profile-header h1 {
+  color: #183b56;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.profile-header p:last-child {
+  color: #718096;
+  font-size: 14px;
+}
+
+.profile-back-button {
+  padding: 11px 17px;
+  background: white;
+  color: #299bc8;
+  border: 1px solid #dce7ef;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.profile-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 28px;
+  background: white;
+  border: 1px solid #e4edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 14px rgba(30, 64, 100, 0.06);
+}
+
+.profile-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e9eff4;
+}
+
+.profile-avatar-large {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2f4fb;
+  color: #299bc8;
+  border-radius: 50%;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.profile-card-header h2 {
+  margin: 0 0 6px;
+  color: #244b68;
+  font-size: 19px;
+}
+
+.profile-card-header p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.profile-edit-button {
+  margin-left: auto;
+  padding: 10px 16px;
+  background: #eaf6fb;
+  color: #208db8;
+  border: 1px solid #cce8f3;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-section-title {
+  color: #244b68;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-field label {
+  color: #536b7d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.profile-field input,
+.profile-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d6e2ec;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+  color: #334155;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.profile-field input:focus,
+.profile-field select:focus {
+  border-color: #38a3d1;
+  box-shadow: 0 0 0 2px rgba(56, 163, 209, 0.12);
+}
+
+.profile-field input:disabled,
+.profile-field select:disabled {
+  background: #f5f8fa;
+  color: #718096;
+  cursor: not-allowed;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #e9eff4;
+}
+
+.profile-cancel-button,
+.profile-save-button {
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-cancel-button {
+  background: white;
+  color: #536b7d;
+  border: 1px solid #dce7ef;
+}
+
+.profile-save-button {
+  background: #299bc8;
+  color: white;
+  border: none;
+}
+
+.profile-save-button:hover {
+  background: #187fae;
+}
+
+.profile-save-button:disabled,
+.profile-cancel-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.profile-success {
+  padding: 12px;
+  margin-bottom: 20px;
+  background: #e8f5ed;
+  color: #28734b;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.profile-error {
+  padding: 12px;
+  margin-bottom: 20px;
+  background: #fdeaea;
+  color: #b83d3d;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.profile-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f9fc;
+  color: #299bc8;
+  font-family: "Inter", sans-serif;
+}
+
+.profile-footer {
+  margin-top: 30px;
+  color: #8795a3;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .profile-page {
+    padding: 18px;
+  }
+
+  .profile-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .profile-header h1 {
+    font-size: 23px;
+  }
+
+  .profile-card {
+    padding: 18px;
+  }
+
+  .profile-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card-header {
+    flex-wrap: wrap;
+  }
+
+  .profile-edit-button {
+    margin-left: 0;
+  }
+}

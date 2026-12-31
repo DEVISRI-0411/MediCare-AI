@@ -1,0 +1,315 @@
+
+.medication-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f5f9fc;
+  font-family: "Inter", sans-serif;
+  color: #243447;
+}
+
+.medication-header {
+  margin-bottom: 25px;
+}
+
+.medication-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  color: #183b56;
+}
+
+.medication-header p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.medication-form-card,
+.medication-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(30, 64, 100, 0.06);
+  border: 1px solid #e6eef5;
+}
+
+.medication-form-card {
+  margin-bottom: 30px;
+}
+
+.medication-form-card h2,
+.medication-list-header h2 {
+  font-size: 19px;
+  color: #244b68;
+  margin: 0 0 22px;
+}
+
+.medication-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.medication-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.medication-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #425466;
+}
+
+.medication-field input,
+.medication-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d6e2ec;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #334155;
+  outline: none;
+  background: #ffffff;
+}
+
+.medication-field input:focus,
+.medication-field textarea:focus {
+  border-color: #38a3d1;
+  box-shadow: 0 0 0 2px rgba(56, 163, 209, 0.12);
+}
+
+.medication-field textarea {
+  resize: vertical;
+}
+
+.medication-instructions {
+  grid-column: 1 / -1;
+}
+
+.medication-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.medication-submit-btn,
+.medication-cancel-btn,
+.medication-edit-btn,
+.medication-toggle-btn,
+.medication-delete-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 17px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.medication-submit-btn {
+  background: #299bc8;
+  color: white;
+}
+
+.medication-submit-btn:hover {
+  background: #187fae;
+}
+
+.medication-cancel-btn {
+  background: #e8eef3;
+  color: #475569;
+}
+
+.medication-list-section {
+  margin-top: 25px;
+}
+
+.medication-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.medication-list-header h2 {
+  margin: 0;
+}
+
+.medication-list-header span {
+  background: #e1f3ed;
+  color: #23815e;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.medication-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.medication-card {
+  padding: 20px;
+}
+
+.medication-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #edf2f6;
+}
+
+.medication-card-top h3 {
+  font-size: 17px;
+  color: #244b68;
+  margin: 0 0 6px;
+}
+
+.medication-dosage {
+  font-size: 13px;
+  color: #718096;
+  margin: 0;
+}
+
+.medication-status {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.medication-status.active {
+  background: #e0f5e9;
+  color: #218653;
+}
+
+.medication-status.inactive {
+  background: #fce8e8;
+  color: #c44c4c;
+}
+
+.medication-details {
+  padding: 13px 0;
+}
+
+.medication-details p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.medication-details strong {
+  color: #34495e;
+}
+
+.medication-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #edf2f6;
+}
+
+.medication-edit-btn {
+  background: #e1f2fb;
+  color: #1680ad;
+}
+
+.medication-toggle-btn {
+  background: #e5f4e9;
+  color: #27814e;
+}
+
+.medication-delete-btn {
+  background: #fdeaea;
+  color: #c34b4b;
+}
+
+.medication-edit-btn:hover,
+.medication-toggle-btn:hover,
+.medication-delete-btn:hover {
+  opacity: 0.8;
+}
+
+.medication-success,
+.medication-error {
+  padding: 12px 15px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.medication-success {
+  background: #e5f6eb;
+  color: #247b49;
+  border: 1px solid #c8ebd4;
+}
+
+.medication-error {
+  background: #fdeaea;
+  color: #b83d3d;
+  border: 1px solid #f5cccc;
+}
+
+.medication-empty {
+  background: #ffffff;
+  border: 1px solid #e6eef5;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+}
+
+.medication-empty h3 {
+  color: #244b68;
+  margin: 0 0 8px;
+}
+
+.medication-empty p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .medication-page {
+    padding: 18px;
+  }
+
+  .medication-form-grid,
+  .medication-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medication-instructions {
+    grid-column: auto;
+  }
+
+  .medication-list-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .medication-form-card,
+  .medication-card {
+    padding: 16px;
+  }
+
+  .medication-card-actions {
+    flex-direction: column;
+  }
+
+  .medication-card-actions button {
+    width: 100%;
+  }
+}

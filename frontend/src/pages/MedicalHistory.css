@@ -1,0 +1,279 @@
+
+.medical-history-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f9fc;
+  font-family: "Inter", sans-serif;
+  color: #243447;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.history-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #243447;
+}
+
+.history-header p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.history-count {
+  background: #e6f5f1;
+  padding: 15px 25px;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 110px;
+}
+
+.history-count span {
+  display: block;
+  font-size: 25px;
+  font-weight: 700;
+  color: #299b89;
+}
+
+.history-count small {
+  color: #64748b;
+}
+
+.history-form-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+  margin-bottom: 35px;
+}
+
+.history-form-card h2,
+.history-records-section h2 {
+  font-size: 20px;
+  margin-bottom: 22px;
+  color: #243447;
+}
+
+.history-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.history-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.history-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.history-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.history-field input,
+.history-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  color: #243447;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.history-field input:focus,
+.history-field textarea:focus {
+  border-color: #45b5d1;
+  box-shadow: 0 0 0 3px rgba(69, 181, 209, 0.12);
+}
+
+.history-field textarea {
+  resize: vertical;
+}
+
+.history-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.history-submit-btn,
+.history-cancel-btn,
+.history-edit-btn,
+.history-delete-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.history-submit-btn {
+  background: #299b89;
+  color: #ffffff;
+}
+
+.history-submit-btn:hover {
+  background: #218575;
+}
+
+.history-cancel-btn {
+  background: #e8edf2;
+  color: #475569;
+}
+
+.history-records-section {
+  margin-top: 30px;
+}
+
+.history-records-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.history-record-card {
+  background: #ffffff;
+  padding: 23px;
+  border-radius: 13px;
+  border-left: 4px solid #45b5d1;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  overflow-wrap: anywhere;
+}
+
+.record-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.record-card-header h3 {
+  font-size: 17px;
+  color: #299b89;
+}
+
+.record-card-header span {
+  font-size: 12px;
+  color: #718096;
+  background: #edf5f8;
+  padding: 5px 9px;
+  border-radius: 6px;
+}
+
+.history-record-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.history-record-card strong {
+  color: #334155;
+}
+
+.record-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.history-edit-btn {
+  background: #e4f4fb;
+  color: #2586a8;
+}
+
+.history-edit-btn:hover {
+  background: #d2edf7;
+}
+
+.history-delete-btn {
+  background: #feecec;
+  color: #d64545;
+}
+
+.history-delete-btn:hover {
+  background: #fbdada;
+}
+
+.history-success,
+.history-error {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.history-success {
+  background: #e6f5ed;
+  color: #21804f;
+}
+
+.history-error {
+  background: #fdeaea;
+  color: #c53030;
+}
+
+.history-empty {
+  background: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  color: #718096;
+}
+
+@media (max-width: 768px) {
+  .medical-history-page {
+    padding: 20px;
+  }
+
+  .history-header {
+    align-items: flex-start;
+  }
+
+  .history-form-grid,
+  .history-records-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .history-field.full-width {
+    grid-column: auto;
+  }
+
+  .history-form-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .history-header {
+    flex-direction: column;
+  }
+
+  .history-form-actions {
+    flex-direction: column;
+  }
+
+  .history-submit-btn,
+  .history-cancel-btn {
+    width: 100%;
+  }
+}

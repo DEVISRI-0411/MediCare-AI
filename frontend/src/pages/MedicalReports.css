@@ -1,0 +1,380 @@
+
+/* =====================================
+   MEDICARE AI - MEDICAL REPORTS
+===================================== */
+
+.medical-reports-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f9fc;
+  font-family: "Inter", sans-serif;
+  color: #243447;
+}
+
+/* HEADER */
+
+.medical-reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.medical-reports-label {
+  color: #299b89;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.medical-reports-header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.medical-reports-subtitle {
+  color: #718096;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* SUCCESS AND ERROR */
+
+.report-success,
+.report-error {
+  padding: 14px 18px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.report-success {
+  background: #e7f8ef;
+  color: #218653;
+  border: 1px solid #c4ecd4;
+}
+
+.report-error {
+  background: #fff0f0;
+  color: #d64545;
+  border: 1px solid #f5cccc;
+}
+
+/* UPLOAD CARD */
+
+.report-upload-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(40, 70, 100, 0.06);
+  margin-bottom: 35px;
+}
+
+.report-section-heading,
+.report-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.report-section-heading h2,
+.report-list-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.report-section-heading p,
+.report-list-heading p {
+  font-size: 13px;
+  color: #8492a6;
+  margin: 0;
+}
+
+.report-icon {
+  font-size: 30px;
+  background: #eaf5ff;
+  padding: 13px;
+  border-radius: 12px;
+}
+
+/* FORM */
+
+.report-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.report-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.report-form-group select,
+.report-form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce5ed;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #34495e;
+  outline: none;
+}
+
+.report-form-group select:focus,
+.report-form-group input:focus {
+  border-color: #58a9dc;
+  box-shadow: 0 0 0 3px rgba(88, 169, 220, 0.12);
+}
+
+.report-form-group small {
+  color: #8492a6;
+  margin-top: 7px;
+  font-size: 11px;
+}
+
+.selected-file {
+  font-size: 13px;
+  color: #299b89;
+  margin-bottom: 18px;
+}
+
+/* BUTTONS */
+
+.report-upload-button {
+  background: #299b89;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.report-upload-button:hover {
+  background: #218574;
+}
+
+.report-upload-button:disabled,
+.report-refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.report-refresh-button {
+  background: #eaf5ff;
+  color: #328fc5;
+  border: 1px solid #d4eafa;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* REPORT LIST */
+
+.report-list-section {
+  margin-top: 10px;
+}
+
+.report-list-heading {
+  margin-bottom: 20px;
+}
+
+.report-empty-state {
+  background: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 14px;
+  color: #8492a6;
+  box-shadow: 0 3px 15px rgba(40, 70, 100, 0.04);
+}
+
+.report-empty-state span {
+  font-size: 38px;
+}
+
+.report-empty-state h3 {
+  color: #34495e;
+  font-size: 17px;
+  margin: 15px 0 8px;
+}
+
+.report-empty-state p {
+  font-size: 13px;
+}
+
+/* REPORT CARDS */
+
+.report-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.report-card {
+  background: #ffffff;
+  border-radius: 13px;
+  padding: 22px;
+  box-shadow: 0 3px 15px rgba(40, 70, 100, 0.05);
+  border: 1px solid #edf2f7;
+}
+
+.report-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.report-file-icon {
+  background: #eaf5ff;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 22px;
+}
+
+.report-file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.report-file-info h3 {
+  font-size: 14px;
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.report-file-info p {
+  font-size: 12px;
+  color: #8492a6;
+  margin: 0;
+}
+
+.report-status {
+  background: #fff4df;
+  color: #c58b25;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.report-status.processed {
+  background: #e7f8ef;
+  color: #218653;
+}
+
+.report-date {
+  font-size: 11px;
+  color: #8492a6;
+  margin: 17px 0;
+}
+
+/* REPORT ACTIONS */
+
+.report-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.report-actions button {
+  flex: 1;
+  min-width: 110px;
+  padding: 10px;
+  border-radius: 7px;
+  border: none;
+  background: #eaf5ff;
+  color: #328fc5;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.report-actions button:hover {
+  background: #d7ecfb;
+}
+
+.report-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* EXTRACTED TEXT AND AI SUMMARY */
+
+.report-content {
+  margin-top: 18px;
+  padding: 15px;
+  background: #f5f9fc;
+  border-radius: 9px;
+}
+
+.report-content h4 {
+  color: #328fc5;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.report-content p {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #536477;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.report-ai-summary {
+  background: #edfaf5;
+}
+
+.report-ai-summary h4 {
+  color: #299b89;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .medical-reports-page {
+    padding: 20px 15px;
+  }
+
+  .medical-reports-header h1 {
+    font-size: 24px;
+  }
+
+  .report-upload-card {
+    padding: 20px;
+  }
+
+  .report-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .report-card-top {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .report-list-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .report-actions {
+    flex-direction: column;
+  }
+}
